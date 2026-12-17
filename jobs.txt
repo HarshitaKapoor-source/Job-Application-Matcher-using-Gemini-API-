@@ -1,0 +1,19 @@
+Title: Data Analyst
+Company: ABC Technologies
+
+Required Skills: Python, SQL, Excel, Power BI, Statistics
+
+Job Description:
+Looking for a Data Analyst with knowledge of
+Python, SQL, Excel, Power BI and Statistics.
+
+=====
+Title: Junior Data Scientist
+Company: XYZ Solutions
+
+Required Skills: Python, Machine Learning, SQL, Pandas, NumPy
+
+Job Description:
+Candidate should know Python, Machine Learning,
+SQL, Pandas and NumPy.
+=====
